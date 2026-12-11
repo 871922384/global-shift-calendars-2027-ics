@@ -1,0 +1,1300 @@
+{
+  "name": "global-shift-patterns-2027",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "year": 2027,
+  "default_start": "2027-01-01",
+  "count": 21,
+  "source": "jikeyan-research-mcp/datasets/shift-work-cycle-templates.json (v1.0.0) merged with the jipaiban.junshian.cn 2027 holiday matrix slug map",
+  "url_templates": {
+    "generic_pattern": "https://jipaiban.junshian.cn/calendars-2027/{slug}/",
+    "country_pattern": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/{slug}/",
+    "country_hub": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/",
+    "career": "https://jipaiban.junshian.cn/careers/{slug}/",
+    "calendar_index": "https://jipaiban.junshian.cn/calendars-2027/"
+  },
+  "locales": [
+    "zh",
+    "en",
+    "ja",
+    "es",
+    "de",
+    "ko",
+    "fr",
+    "pt"
+  ],
+  "patterns": [
+    {
+      "id": "fortyeight_ninetysix",
+      "slug": "48-96",
+      "name_en": "48/96 (2 days on, 4 days off)",
+      "name_zh": "48/96 值班制",
+      "region": "United States",
+      "category": "24-hour",
+      "description": "Two consecutive 24-hour duty periods followed by four days off.",
+      "cycle_length_days": 6,
+      "cycle": [
+        "X",
+        "X",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "X",
+          "name_en": "24-hour on-call / in-house duty",
+          "name_zh": "24小时值班／住院总",
+          "start": "08:00",
+          "end": "08:00",
+          "hours": 24,
+          "overnight": true,
+          "color": "#7048E8"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        }
+      ],
+      "estimated_hours_per_cycle": 48,
+      "notes": "Used in EMS and fire-based medical services; a scheduling reference only.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/48-96/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/48-96/",
+      "app_deep_link": "/open/cycle?pattern=48-96&name=48/96%20(2%20days%20on,%204%20days%20off)&start=2027-01-01"
+    },
+    {
+      "id": "australian_8h_rostered",
+      "slug": "australian-8h-rostered",
+      "name_en": "Australian 8-hour rostered rotation",
+      "name_zh": "澳大利亚 8 小时轮值",
+      "region": "Australia",
+      "category": "8-hour",
+      "description": "Five morning shifts, two rest days, five afternoons, two rest days, five nights, two rest days.",
+      "cycle_length_days": 21,
+      "cycle": [
+        "M",
+        "M",
+        "M",
+        "M",
+        "M",
+        "O",
+        "O",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "O",
+        "O",
+        "G",
+        "G",
+        "G",
+        "G",
+        "G",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "M",
+          "name_en": "Morning shift (8 h)",
+          "name_zh": "早班（8小时）",
+          "start": "07:00",
+          "end": "15:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#F6C344"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        },
+        {
+          "code": "A",
+          "name_en": "Afternoon shift (8 h)",
+          "name_zh": "中班／小夜班（8小时）",
+          "start": "15:00",
+          "end": "23:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#E8833A"
+        },
+        {
+          "code": "G",
+          "name_en": "Night shift (8 h)",
+          "name_zh": "夜班／大夜班（8小时）",
+          "start": "23:00",
+          "end": "07:00",
+          "hours": 8,
+          "overnight": true,
+          "color": "#3B5BDB"
+        }
+      ],
+      "estimated_hours_per_cycle": 120,
+      "notes": "Block rotation with weekend rest built into each block.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/australian-8h-rostered/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/australian-8h-rostered/",
+      "app_deep_link": "/open/cycle?pattern=australian-8h-rostered&name=Australian%208-hour%20rostered%20rotation&start=2027-01-01"
+    },
+    {
+      "id": "continental_21d",
+      "slug": "continental-21d",
+      "name_en": "Continental forward rotation (21 days)",
+      "name_zh": "大陆式顺向轮班（21天）",
+      "region": "Europe",
+      "category": "8-hour",
+      "description": "Three weeks of morning, afternoon and night blocks with rest days between blocks.",
+      "cycle_length_days": 21,
+      "cycle": [
+        "M",
+        "M",
+        "M",
+        "M",
+        "M",
+        "O",
+        "O",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "O",
+        "O",
+        "G",
+        "G",
+        "G",
+        "G",
+        "G",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "M",
+          "name_en": "Morning shift (8 h)",
+          "name_zh": "早班（8小时）",
+          "start": "07:00",
+          "end": "15:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#F6C344"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        },
+        {
+          "code": "A",
+          "name_en": "Afternoon shift (8 h)",
+          "name_zh": "中班／小夜班（8小时）",
+          "start": "15:00",
+          "end": "23:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#E8833A"
+        },
+        {
+          "code": "G",
+          "name_en": "Night shift (8 h)",
+          "name_zh": "夜班／大夜班（8小时）",
+          "start": "23:00",
+          "end": "07:00",
+          "hours": 8,
+          "overnight": true,
+          "color": "#3B5BDB"
+        }
+      ],
+      "estimated_hours_per_cycle": 120,
+      "notes": "Also known as the continental or 3-week rotating shift.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/continental-21d/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/continental-21d/",
+      "app_deep_link": "/open/cycle?pattern=continental-21d&name=Continental%20forward%20rotation%20(21%20days)&start=2027-01-01"
+    },
+    {
+      "id": "dupont_28d",
+      "slug": "dupont-12h",
+      "name_en": "DuPont-style 12-hour rotation (28 days)",
+      "name_zh": "杜邦式 12 小时轮班（28天）",
+      "region": "United States",
+      "category": "12-hour",
+      "description": "Four-crew 12-hour rotation with extended night blocks and a long break at the end of the cycle.",
+      "cycle_length_days": 28,
+      "cycle": [
+        "N",
+        "N",
+        "N",
+        "N",
+        "O",
+        "O",
+        "O",
+        "D",
+        "D",
+        "D",
+        "D",
+        "O",
+        "O",
+        "O",
+        "N",
+        "N",
+        "N",
+        "O",
+        "O",
+        "O",
+        "D",
+        "D",
+        "D",
+        "D",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "N",
+          "name_en": "Night shift (12 h)",
+          "name_zh": "夜班（12小时）",
+          "start": "19:00",
+          "end": "07:00",
+          "hours": 12,
+          "overnight": true,
+          "color": "#3B5BDB"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        },
+        {
+          "code": "D",
+          "name_en": "Day shift (12 h)",
+          "name_zh": "白班（12小时）",
+          "start": "07:00",
+          "end": "19:00",
+          "hours": 12,
+          "overnight": false,
+          "color": "#F6C344"
+        }
+      ],
+      "estimated_hours_per_cycle": 180,
+      "notes": "A four-team 12-hour pattern derived from the DuPont rotation; check local working-time limits.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/dupont-12h/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/dupont-12h/",
+      "app_deep_link": "/open/cycle?pattern=dupont-12h&name=DuPont-style%2012-hour%20rotation%20(28%20days)&start=2027-01-01"
+    },
+    {
+      "id": "evening_only_8h",
+      "slug": "evening-only-8h",
+      "name_en": "Fixed evening shift",
+      "name_zh": "固定中班 8 小时",
+      "region": "Global",
+      "category": "8-hour",
+      "description": "Fixed afternoon/evening coverage with two rest days.",
+      "cycle_length_days": 7,
+      "cycle": [
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "A",
+          "name_en": "Afternoon shift (8 h)",
+          "name_zh": "中班／小夜班（8小时）",
+          "start": "15:00",
+          "end": "23:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#E8833A"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        }
+      ],
+      "estimated_hours_per_cycle": 40,
+      "notes": "Useful for evening outpatient and clinic coverage.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/evening-only-8h/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/evening-only-8h/",
+      "app_deep_link": "/open/cycle?pattern=evening-only-8h&name=Fixed%20evening%20shift&start=2027-01-01"
+    },
+    {
+      "id": "five_on_two_off_12h",
+      "slug": "five-on-two-off-12h",
+      "name_en": "5 on / 2 off 12-hour days",
+      "name_zh": "做五休二 12 小时白班",
+      "region": "Global",
+      "category": "12-hour",
+      "description": "Five consecutive 12-hour day shifts followed by two rest days.",
+      "cycle_length_days": 7,
+      "cycle": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "D",
+          "name_en": "Day shift (12 h)",
+          "name_zh": "白班（12小时）",
+          "start": "07:00",
+          "end": "19:00",
+          "hours": 12,
+          "overnight": false,
+          "color": "#F6C344"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        }
+      ],
+      "estimated_hours_per_cycle": 60,
+      "notes": "Check cumulative weekly hours against local regulations before use.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/five-on-two-off-12h/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/five-on-two-off-12h/",
+      "app_deep_link": "/open/cycle?pattern=five-on-two-off-12h&name=5%20on%20/%202%20off%2012-hour%20days&start=2027-01-01"
+    },
+    {
+      "id": "five_on_two_off_8h",
+      "slug": "five-on-two-off-8h",
+      "name_en": "5 on / 2 off office-hours",
+      "name_zh": "做五休二常白班",
+      "region": "Global",
+      "category": "8-hour",
+      "description": "Standard Monday-to-Friday daytime schedule with a two-day weekend.",
+      "cycle_length_days": 7,
+      "cycle": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "W",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "W",
+          "name_en": "Office-hours day (8 h)",
+          "name_zh": "常白班（8小时）",
+          "start": "09:00",
+          "end": "17:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#40C057"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        }
+      ],
+      "estimated_hours_per_cycle": 40,
+      "notes": "Baseline template for outpatient clinics, research coordinators and administrative staff.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/five-on-two-off-8h/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/five-on-two-off-8h/",
+      "app_deep_link": "/open/cycle?pattern=five-on-two-off-8h&name=5%20on%20/%202%20off%20office-hours&start=2027-01-01"
+    },
+    {
+      "id": "four_crews_three_shifts",
+      "slug": "four-crews-three-shifts",
+      "name_en": "Four crews, three shifts (4 groups / 3 shifts)",
+      "name_zh": "四班三倒",
+      "region": "China",
+      "category": "8-hour",
+      "description": "Four crews cover three 8-hour shifts so one crew rests each cycle; each shift worked twice before rotation.",
+      "cycle_length_days": 8,
+      "cycle": [
+        "M",
+        "M",
+        "A",
+        "A",
+        "G",
+        "G",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "M",
+          "name_en": "Morning shift (8 h)",
+          "name_zh": "早班（8小时）",
+          "start": "07:00",
+          "end": "15:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#F6C344"
+        },
+        {
+          "code": "A",
+          "name_en": "Afternoon shift (8 h)",
+          "name_zh": "中班／小夜班（8小时）",
+          "start": "15:00",
+          "end": "23:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#E8833A"
+        },
+        {
+          "code": "G",
+          "name_en": "Night shift (8 h)",
+          "name_zh": "夜班／大夜班（8小时）",
+          "start": "23:00",
+          "end": "07:00",
+          "hours": 8,
+          "overnight": true,
+          "color": "#3B5BDB"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        }
+      ],
+      "estimated_hours_per_cycle": 48,
+      "notes": "Widely used in Chinese nursing and continuous process industries.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/four-crews-three-shifts/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/four-crews-three-shifts/",
+      "app_deep_link": "/open/cycle?pattern=four-crews-three-shifts&name=Four%20crews,%20three%20shifts%20(4%20groups%20/%203%20shifts)&start=2027-01-01"
+    },
+    {
+      "id": "four_on_four_off_12h",
+      "slug": "four-on-four-off-12h",
+      "name_en": "4 on / 4 off, 12-hour",
+      "name_zh": "上四休四 12 小时",
+      "region": "United Kingdom / Europe",
+      "category": "12-hour",
+      "description": "Four consecutive 12-hour day shifts, four rest days, four night shifts, four rest days.",
+      "cycle_length_days": 16,
+      "cycle": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "O",
+        "O",
+        "O",
+        "O",
+        "N",
+        "N",
+        "N",
+        "N",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "D",
+          "name_en": "Day shift (12 h)",
+          "name_zh": "白班（12小时）",
+          "start": "07:00",
+          "end": "19:00",
+          "hours": 12,
+          "overnight": false,
+          "color": "#F6C344"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        },
+        {
+          "code": "N",
+          "name_en": "Night shift (12 h)",
+          "name_zh": "夜班（12小时）",
+          "start": "19:00",
+          "end": "07:00",
+          "hours": 12,
+          "overnight": true,
+          "color": "#3B5BDB"
+        }
+      ],
+      "estimated_hours_per_cycle": 96,
+      "notes": "Common in UK emergency services and continuous operations.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/four-on-four-off-12h/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/four-on-four-off-12h/",
+      "app_deep_link": "/open/cycle?pattern=four-on-four-off-12h&name=4%20on%20/%204%20off,%2012-hour&start=2027-01-01"
+    },
+    {
+      "id": "in_house_24h_1in4",
+      "slug": "in-house-24h-1in4",
+      "name_en": "1-in-4 24-hour in-house on-call",
+      "name_zh": "四天一次 24 小时值班",
+      "region": "China / global",
+      "category": "24-hour",
+      "description": "One 24-hour in-house duty day followed by three recovery/ordinary days.",
+      "cycle_length_days": 4,
+      "cycle": [
+        "X",
+        "O",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "X",
+          "name_en": "24-hour on-call / in-house duty",
+          "name_zh": "24小时值班／住院总",
+          "start": "08:00",
+          "end": "08:00",
+          "hours": 24,
+          "overnight": true,
+          "color": "#7048E8"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        }
+      ],
+      "estimated_hours_per_cycle": 24,
+      "notes": "Common for resident physicians; subsequent rest must comply with local duty-hour rules.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/in-house-24h-1in4/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/in-house-24h-1in4/",
+      "app_deep_link": "/open/cycle?pattern=in-house-24h-1in4&name=1-in-4%2024-hour%20in-house%20on-call&start=2027-01-01"
+    },
+    {
+      "id": "japanese_4team_3shift",
+      "slug": "japanese-4team-3shift",
+      "name_en": "Japanese 4-team 3-shift (8 h)",
+      "name_zh": "日本四组三班制 8 小时",
+      "region": "Japan",
+      "category": "8-hour",
+      "description": "Four teams cover morning, afternoon and night shifts with a rest day built in.",
+      "cycle_length_days": 8,
+      "cycle": [
+        "M",
+        "M",
+        "A",
+        "A",
+        "G",
+        "G",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "M",
+          "name_en": "Morning shift (8 h)",
+          "name_zh": "早班（8小时）",
+          "start": "07:00",
+          "end": "15:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#F6C344"
+        },
+        {
+          "code": "A",
+          "name_en": "Afternoon shift (8 h)",
+          "name_zh": "中班／小夜班（8小时）",
+          "start": "15:00",
+          "end": "23:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#E8833A"
+        },
+        {
+          "code": "G",
+          "name_en": "Night shift (8 h)",
+          "name_zh": "夜班／大夜班（8小时）",
+          "start": "23:00",
+          "end": "07:00",
+          "hours": 8,
+          "overnight": true,
+          "color": "#3B5BDB"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        }
+      ],
+      "estimated_hours_per_cycle": 48,
+      "notes": "Equivalent in structure to the Chinese four-crew three-shift pattern.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/japanese-4team-3shift/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/japanese-4team-3shift/",
+      "app_deep_link": "/open/cycle?pattern=japanese-4team-3shift&name=Japanese%204-team%203-shift%20(8%20h)&start=2027-01-01"
+    },
+    {
+      "id": "nursing_12h_3on3off",
+      "slug": "nursing-12h-3on3off",
+      "name_en": "Nursing 3 on / 3 off, 12-hour",
+      "name_zh": "护理 上三休三 12 小时",
+      "region": "China / global",
+      "category": "12-hour",
+      "description": "Three 12-hour day shifts, three rest days, three night shifts, three rest days.",
+      "cycle_length_days": 12,
+      "cycle": [
+        "D",
+        "D",
+        "D",
+        "O",
+        "O",
+        "O",
+        "N",
+        "N",
+        "N",
+        "O",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "D",
+          "name_en": "Day shift (12 h)",
+          "name_zh": "白班（12小时）",
+          "start": "07:00",
+          "end": "19:00",
+          "hours": 12,
+          "overnight": false,
+          "color": "#F6C344"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        },
+        {
+          "code": "N",
+          "name_en": "Night shift (12 h)",
+          "name_zh": "夜班（12小时）",
+          "start": "19:00",
+          "end": "07:00",
+          "hours": 12,
+          "overnight": true,
+          "color": "#3B5BDB"
+        }
+      ],
+      "estimated_hours_per_cycle": 72,
+      "notes": "Frequently used in inpatient nursing units with 12-hour shifts.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/nursing-12h-3on3off/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/nursing-12h-3on3off/",
+      "app_deep_link": "/open/cycle?pattern=nursing-12h-3on3off&name=Nursing%203%20on%20/%203%20off,%2012-hour&start=2027-01-01"
+    },
+    {
+      "id": "panama_28d",
+      "slug": "panama-2-2-3",
+      "name_en": "Panama / 2-2-3 schedule (28 days)",
+      "name_zh": "巴拿马班 2-2-3（28天）",
+      "region": "United States / global",
+      "category": "12-hour",
+      "description": "Two teams alternate 12-hour day and night blocks in a 2-on, 2-off, 3-on pattern with a long rest block.",
+      "cycle_length_days": 28,
+      "cycle": [
+        "D",
+        "D",
+        "O",
+        "O",
+        "N",
+        "N",
+        "O",
+        "O",
+        "O",
+        "D",
+        "D",
+        "D",
+        "O",
+        "O",
+        "N",
+        "N",
+        "N",
+        "O",
+        "O",
+        "O",
+        "D",
+        "D",
+        "D",
+        "D",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "D",
+          "name_en": "Day shift (12 h)",
+          "name_zh": "白班（12小时）",
+          "start": "07:00",
+          "end": "19:00",
+          "hours": 12,
+          "overnight": false,
+          "color": "#F6C344"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        },
+        {
+          "code": "N",
+          "name_en": "Night shift (12 h)",
+          "name_zh": "夜班（12小时）",
+          "start": "19:00",
+          "end": "07:00",
+          "hours": 12,
+          "overnight": true,
+          "color": "#3B5BDB"
+        }
+      ],
+      "estimated_hours_per_cycle": 168,
+      "notes": "Also called the 2-2-3 or Chicago rotation; every other weekend is off.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/panama-2-2-3/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/panama-2-2-3/",
+      "app_deep_link": "/open/cycle?pattern=panama-2-2-3&name=Panama%20/%202-2-3%20schedule%20(28%20days)&start=2027-01-01"
+    },
+    {
+      "id": "permanent_nights_12h",
+      "slug": "permanent-nights-12h",
+      "name_en": "Permanent night shift, 12-hour",
+      "name_zh": "专职夜班 12 小时",
+      "region": "Global",
+      "category": "12-hour",
+      "description": "Fixed night team with four nights on and three rest days.",
+      "cycle_length_days": 7,
+      "cycle": [
+        "N",
+        "N",
+        "N",
+        "N",
+        "O",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "N",
+          "name_en": "Night shift (12 h)",
+          "name_zh": "夜班（12小时）",
+          "start": "19:00",
+          "end": "07:00",
+          "hours": 12,
+          "overnight": true,
+          "color": "#3B5BDB"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        }
+      ],
+      "estimated_hours_per_cycle": 48,
+      "notes": "Avoids circadian re-entrainment from rotation but has its own health considerations.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/permanent-nights-12h/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/permanent-nights-12h/",
+      "app_deep_link": "/open/cycle?pattern=permanent-nights-12h&name=Permanent%20night%20shift,%2012-hour&start=2027-01-01"
+    },
+    {
+      "id": "rapid_forward_7d",
+      "slug": "rapid-forward-7d",
+      "name_en": "Rapid forward rotation (7 days)",
+      "name_zh": "快速顺向轮班（7天）",
+      "region": "Scandinavia / Europe",
+      "category": "8-hour",
+      "description": "Two days on each of morning, afternoon and night shifts followed by a rest day.",
+      "cycle_length_days": 7,
+      "cycle": [
+        "M",
+        "M",
+        "A",
+        "A",
+        "G",
+        "G",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "M",
+          "name_en": "Morning shift (8 h)",
+          "name_zh": "早班（8小时）",
+          "start": "07:00",
+          "end": "15:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#F6C344"
+        },
+        {
+          "code": "A",
+          "name_en": "Afternoon shift (8 h)",
+          "name_zh": "中班／小夜班（8小时）",
+          "start": "15:00",
+          "end": "23:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#E8833A"
+        },
+        {
+          "code": "G",
+          "name_en": "Night shift (8 h)",
+          "name_zh": "夜班／大夜班（8小时）",
+          "start": "23:00",
+          "end": "07:00",
+          "hours": 8,
+          "overnight": true,
+          "color": "#3B5BDB"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        }
+      ],
+      "estimated_hours_per_cycle": 48,
+      "notes": "Short, forward-rotating cycles are associated with better circadian adaptation.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/rapid-forward-7d/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/rapid-forward-7d/",
+      "app_deep_link": "/open/cycle?pattern=rapid-forward-7d&name=Rapid%20forward%20rotation%20(7%20days)&start=2027-01-01"
+    },
+    {
+      "id": "seven_on_seven_off_12h",
+      "slug": "seven-on-seven-off-12h",
+      "name_en": "7 on / 7 off, 12-hour",
+      "name_zh": "上七休七 12 小时",
+      "region": "United States / Australia",
+      "category": "12-hour",
+      "description": "Seven consecutive 12-hour day shifts followed by seven rest days, then a night block.",
+      "cycle_length_days": 28,
+      "cycle": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "N",
+        "N",
+        "N",
+        "N",
+        "N",
+        "N",
+        "N",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "D",
+          "name_en": "Day shift (12 h)",
+          "name_zh": "白班（12小时）",
+          "start": "07:00",
+          "end": "19:00",
+          "hours": 12,
+          "overnight": false,
+          "color": "#F6C344"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        },
+        {
+          "code": "N",
+          "name_en": "Night shift (12 h)",
+          "name_zh": "夜班（12小时）",
+          "start": "19:00",
+          "end": "07:00",
+          "hours": 12,
+          "overnight": true,
+          "color": "#3B5BDB"
+        }
+      ],
+      "estimated_hours_per_cycle": 168,
+      "notes": "Popular in remote-site and fly-in fly-out clinical staffing.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/seven-on-seven-off-12h/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/seven-on-seven-off-12h/",
+      "app_deep_link": "/open/cycle?pattern=seven-on-seven-off-12h&name=7%20on%20/%207%20off,%2012-hour&start=2027-01-01"
+    },
+    {
+      "id": "three_shift_8h",
+      "slug": "three-shift-8h",
+      "name_en": "8-hour three-shift rotation",
+      "name_zh": "三班倒 8 小时",
+      "region": "China / global",
+      "category": "8-hour",
+      "description": "Classic 8-hour morning / afternoon / night coverage with a rest day.",
+      "cycle_length_days": 4,
+      "cycle": [
+        "M",
+        "A",
+        "G",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "M",
+          "name_en": "Morning shift (8 h)",
+          "name_zh": "早班（8小时）",
+          "start": "07:00",
+          "end": "15:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#F6C344"
+        },
+        {
+          "code": "A",
+          "name_en": "Afternoon shift (8 h)",
+          "name_zh": "中班／小夜班（8小时）",
+          "start": "15:00",
+          "end": "23:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#E8833A"
+        },
+        {
+          "code": "G",
+          "name_en": "Night shift (8 h)",
+          "name_zh": "夜班／大夜班（8小时）",
+          "start": "23:00",
+          "end": "07:00",
+          "hours": 8,
+          "overnight": true,
+          "color": "#3B5BDB"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        }
+      ],
+      "estimated_hours_per_cycle": 24,
+      "notes": "Forward (clockwise) rotation M -> A -> G is better tolerated than backward rotation.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/three-shift-8h/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/three-shift-8h/",
+      "app_deep_link": "/open/cycle?pattern=three-shift-8h&name=8-hour%20three-shift%20rotation&start=2027-01-01"
+    },
+    {
+      "id": "three_two_two",
+      "slug": "three-two-two",
+      "name_en": "3-2-2 rotating pattern",
+      "name_zh": "3-2-2 轮班",
+      "region": "United Kingdom",
+      "category": "8-hour",
+      "description": "Three mornings, two afternoons, two nights, then two rest days.",
+      "cycle_length_days": 9,
+      "cycle": [
+        "M",
+        "M",
+        "M",
+        "A",
+        "A",
+        "G",
+        "G",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "M",
+          "name_en": "Morning shift (8 h)",
+          "name_zh": "早班（8小时）",
+          "start": "07:00",
+          "end": "15:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#F6C344"
+        },
+        {
+          "code": "A",
+          "name_en": "Afternoon shift (8 h)",
+          "name_zh": "中班／小夜班（8小时）",
+          "start": "15:00",
+          "end": "23:00",
+          "hours": 8,
+          "overnight": false,
+          "color": "#E8833A"
+        },
+        {
+          "code": "G",
+          "name_en": "Night shift (8 h)",
+          "name_zh": "夜班／大夜班（8小时）",
+          "start": "23:00",
+          "end": "07:00",
+          "hours": 8,
+          "overnight": true,
+          "color": "#3B5BDB"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        }
+      ],
+      "estimated_hours_per_cycle": 56,
+      "notes": "Sometimes called the 3-2-2 / 2-2-3 metrorail pattern.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/three-two-two/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/three-two-two/",
+      "app_deep_link": "/open/cycle?pattern=three-two-two&name=3-2-2%20rotating%20pattern&start=2027-01-01"
+    },
+    {
+      "id": "two_crew_24h",
+      "slug": "two-crew-24h",
+      "name_en": "Two-crew alternate-day 24-hour duty",
+      "name_zh": "两组交替 24 小时值班",
+      "region": "Japan / global",
+      "category": "24-hour",
+      "description": "Alternating 24-hour duty and rest days for two crews.",
+      "cycle_length_days": 2,
+      "cycle": [
+        "X",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "X",
+          "name_en": "24-hour on-call / in-house duty",
+          "name_zh": "24小时值班／住院总",
+          "start": "08:00",
+          "end": "08:00",
+          "hours": 24,
+          "overnight": true,
+          "color": "#7048E8"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        }
+      ],
+      "estimated_hours_per_cycle": 24,
+      "notes": "Minimal two-crew coverage pattern.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/two-crew-24h/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/two-crew-24h/",
+      "app_deep_link": "/open/cycle?pattern=two-crew-24h&name=Two-crew%20alternate-day%2024-hour%20duty&start=2027-01-01"
+    },
+    {
+      "id": "two_shift_12h_2on2off",
+      "slug": "two-shift-12h-2on2off",
+      "name_en": "12-hour two-shift rotation (2 on / 2 off)",
+      "name_zh": "两班倒 12 小时（上二休二）",
+      "region": "China",
+      "category": "12-hour",
+      "description": "Two 12-hour crews alternate day and night blocks with two rest days between blocks.",
+      "cycle_length_days": 6,
+      "cycle": [
+        "D",
+        "D",
+        "N",
+        "N",
+        "O",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "D",
+          "name_en": "Day shift (12 h)",
+          "name_zh": "白班（12小时）",
+          "start": "07:00",
+          "end": "19:00",
+          "hours": 12,
+          "overnight": false,
+          "color": "#F6C344"
+        },
+        {
+          "code": "N",
+          "name_en": "Night shift (12 h)",
+          "name_zh": "夜班（12小时）",
+          "start": "19:00",
+          "end": "07:00",
+          "hours": 12,
+          "overnight": true,
+          "color": "#3B5BDB"
+        },
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        }
+      ],
+      "estimated_hours_per_cycle": 48,
+      "notes": "Common in Chinese hospitals and manufacturing; forward rotation (day then night) is preferred.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/two-shift-12h-2on2off/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/two-shift-12h-2on2off/",
+      "app_deep_link": "/open/cycle?pattern=two-shift-12h-2on2off&name=12-hour%20two-shift%20rotation%20(2%20on%20/%202%20off)&start=2027-01-01"
+    },
+    {
+      "id": "weekend_coverage_12h",
+      "slug": "weekend-coverage-12h",
+      "name_en": "Weekend-only 12-hour coverage",
+      "name_zh": "周末 12 小时值班",
+      "region": "Global",
+      "category": "12-hour",
+      "description": "Weekday rest with paired day and night weekend shifts.",
+      "cycle_length_days": 7,
+      "cycle": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "D",
+        "N",
+        "O"
+      ],
+      "shift_types": [
+        {
+          "code": "O",
+          "name_en": "Off / rest day",
+          "name_zh": "休息／休班",
+          "start": null,
+          "end": null,
+          "hours": 0,
+          "overnight": false,
+          "color": "#ADB5BD"
+        },
+        {
+          "code": "D",
+          "name_en": "Day shift (12 h)",
+          "name_zh": "白班（12小时）",
+          "start": "07:00",
+          "end": "19:00",
+          "hours": 12,
+          "overnight": false,
+          "color": "#F6C344"
+        },
+        {
+          "code": "N",
+          "name_en": "Night shift (12 h)",
+          "name_zh": "夜班（12小时）",
+          "start": "19:00",
+          "end": "07:00",
+          "hours": 12,
+          "overnight": true,
+          "color": "#3B5BDB"
+        }
+      ],
+      "estimated_hours_per_cycle": 24,
+      "notes": "Assign a calendar start date on a Monday for the intended alignment.",
+      "generic_url": "https://jipaiban.junshian.cn/calendars-2027/weekend-coverage-12h/",
+      "country_url_template": "https://jipaiban.junshian.cn/calendars-2027/country/{country}/weekend-coverage-12h/",
+      "app_deep_link": "/open/cycle?pattern=weekend-coverage-12h&name=Weekend-only%2012-hour%20coverage&start=2027-01-01"
+    }
+  ]
+}

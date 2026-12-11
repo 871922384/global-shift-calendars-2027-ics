@@ -1,0 +1,63 @@
+Global Shift Calendars 2027
+Copyright (c) 2026 871922384 and contributors
+
+This repository is dual-licensed by content type.
+
+======================================================================
+PART 1 — CODE: MIT License
+Applies to: scripts/*.py, tests/*.py, .github/workflows/*
+======================================================================
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+======================================================================
+PART 2 — DATA AND CALENDARS: Creative Commons Attribution 4.0
+Applies to: data/*.json, data/*.csv, data/*.txt, ics/**/*.ics,
+            README.md, DATASET_CARD.md, CITATION.cff
+======================================================================
+
+The data files and generated calendars are licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to:
+
+  Share — copy and redistribute the material in any medium or format.
+  Adapt — remix, transform, and build upon the material for any purpose,
+          even commercially.
+
+Under the following terms:
+
+  Attribution — You must give appropriate credit, provide a link to the
+                license, and indicate if changes were made. You may do so
+                in any reasonable manner, but not in any way that suggests
+                the licensor endorses you or your use.
+
+  No additional restrictions — You may not apply legal terms or
+                technological measures that legally restrict others from
+                doing anything the license permits.
+
+Suggested attribution:
+  "Global Shift Calendars 2027" by 871922384 and contributors,
+  https://github.com/871922384/global-shift-calendars-2027-ics,
+  licensed CC BY 4.0. Calendar pages: https://jipaiban.junshian.cn/
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Holiday dates are reference values and are not official government
+publications. Local official announcements prevail.

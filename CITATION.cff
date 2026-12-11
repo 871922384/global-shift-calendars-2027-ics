@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these calendars or the generator, please cite this dataset."
+title: "Global Shift Calendars 2027: 273 RFC 5545 shift-work .ics calendars across 12 countries and 21 rotation patterns"
+type: dataset
+version: 1.0.0
+date-released: "2026-12-12"
+license: CC-BY-4.0
+url: "https://github.com/871922384/global-shift-calendars-2027-ics"
+repository-code: "https://github.com/871922384/global-shift-calendars-2027-ics"
+abstract: >-
+  A public dataset of 273 iCalendar files for 2027: 21 generic shift rotations
+  and 252 country-specific calendars covering China, the United States, the
+  United Kingdom, Japan, Germany, France, Spain, South Korea, Brazil, Canada,
+  Australia, and Singapore. Each country calendar overlays that country's 2027
+  public-holiday reference dates on the rotation and marks working-day
+  overlaps. Code is MIT-licensed; data and calendars are CC-BY-4.0.
+keywords:
+  - shift work
+  - shift calendar
+  - iCalendar
+  - RFC 5545
+  - 2027 holidays
+  - rotation schedule
+  - nurse scheduling
+  - open data
+authors:
+  - name: "Tembri / jipaiban.junshian.cn"
+    website: "https://jipaiban.junshian.cn/"
+  - name: "Global Shift Calendars 2027 contributors"
+    website: "https://github.com/871922384/global-shift-calendars-2027-ics"

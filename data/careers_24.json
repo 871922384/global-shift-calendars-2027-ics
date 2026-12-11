@@ -1,0 +1,829 @@
+{
+  "name": "global-shift-careers-24",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "count": 24,
+  "source": "jipaiban.junshian.cn catalog career_map (24 roles, 7 families, 8 languages)",
+  "families": [
+    {
+      "id": "hospital",
+      "names": {
+        "zh": "医院临床与医技",
+        "en": "Hospital clinical & allied health",
+        "ja": "病院の臨床・コメディカル",
+        "es": "Clínica hospitalaria y salud aliada",
+        "de": "Klinik und Gesundheitsberufe",
+        "ko": "병원 임상·의료지원",
+        "fr": "Clinique hospitalière et paramédical",
+        "pt": "Clínica hospitalar e saúde aliada"
+      },
+      "career_count": 8
+    },
+    {
+      "id": "emergency",
+      "names": {
+        "zh": "应急救援与公共安全",
+        "en": "Emergency response & public safety",
+        "ja": "救急対応と公共安全",
+        "es": "Emergencias y seguridad pública",
+        "de": "Rettungsdienst und öffentliche Sicherheit",
+        "ko": "응급 대응·공공 안전",
+        "fr": "Secours et sécurité publique",
+        "pt": "Emergência e segurança pública"
+      },
+      "career_count": 4
+    },
+    {
+      "id": "aviation",
+      "names": {
+        "zh": "民航与空管",
+        "en": "Aviation & air traffic control",
+        "ja": "航空・管制",
+        "es": "Aviación y control aéreo",
+        "de": "Luftfahrt und Flugsicherung",
+        "ko": "항공·관제",
+        "fr": "Aviation et contrôle aérien",
+        "pt": "Aviação e controle de tráfego aéreo"
+      },
+      "career_count": 2
+    },
+    {
+      "id": "industry",
+      "names": {
+        "zh": "制造与流程工业",
+        "en": "Manufacturing & process industry",
+        "ja": "製造・プロセス産業",
+        "es": "Manufactura e industria de procesos",
+        "de": "Fertigung und Prozessindustrie",
+        "ko": "제조·공정 산업",
+        "fr": "Fabrication et industrie de process",
+        "pt": "Manufatura e indústria de processo"
+      },
+      "career_count": 3
+    },
+    {
+      "id": "tech",
+      "names": {
+        "zh": "数据中心与云运维",
+        "en": "Data center & cloud operations",
+        "ja": "データセンター・クラウド運用",
+        "es": "Centro de datos y operaciones cloud",
+        "de": "Rechenzentrum und Cloud-Betrieb",
+        "ko": "데이터센터·클라우드 운영",
+        "fr": "Centre de données et opérations cloud",
+        "pt": "Data center e operações em nuvem"
+      },
+      "career_count": 2
+    },
+    {
+      "id": "logistics",
+      "names": {
+        "zh": "物流、港口与轨道运输",
+        "en": "Logistics, ports & rail",
+        "ja": "物流・港湾・鉄道",
+        "es": "Logística, puertos y ferrocarril",
+        "de": "Logistik, Häfen und Bahn",
+        "ko": "물류·항만·철도",
+        "fr": "Logistique, ports et rail",
+        "pt": "Logística, portos e ferrovia"
+      },
+      "career_count": 3
+    },
+    {
+      "id": "hospitality",
+      "names": {
+        "zh": "酒店与安保",
+        "en": "Hospitality & security",
+        "ja": "ホテル・警備",
+        "es": "Hotelería y seguridad",
+        "de": "Hotellerie und Sicherheit",
+        "ko": "호텔·보안",
+        "fr": "Hôtellerie et sécurité",
+        "pt": "Hotelaria e segurança"
+      },
+      "career_count": 2
+    }
+  ],
+  "careers": [
+    {
+      "slug": "air-traffic-controller",
+      "family": "aviation",
+      "family_names": {
+        "zh": "民航与空管",
+        "en": "Aviation & air traffic control",
+        "ja": "航空・管制",
+        "es": "Aviación y control aéreo",
+        "de": "Luftfahrt und Flugsicherung",
+        "ko": "항공·관제",
+        "fr": "Aviation et contrôle aérien",
+        "pt": "Aviação e controle de tráfego aéreo"
+      },
+      "names": {
+        "zh": "空中交通管制员",
+        "en": "Air traffic controller",
+        "ja": "航空管制官",
+        "es": "Controlador/a aéreo",
+        "de": "Fluglotse/Fluglotsin",
+        "ko": "항공 교통관제사",
+        "fr": "Contrôleur/euse aérien",
+        "pt": "Controlador(a) de tráfego aéreo"
+      },
+      "recommended_pattern_id": "continental_21d",
+      "recommended_pattern_slug": "continental-21d",
+      "recommended_pattern_name_en": "Continental forward rotation (21 days)",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/air-traffic-controller/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/air-traffic-controller/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/continental-21d/"
+    },
+    {
+      "slug": "cabin-crew-pilot",
+      "family": "aviation",
+      "family_names": {
+        "zh": "民航与空管",
+        "en": "Aviation & air traffic control",
+        "ja": "航空・管制",
+        "es": "Aviación y control aéreo",
+        "de": "Luftfahrt und Flugsicherung",
+        "ko": "항공·관제",
+        "fr": "Aviation et contrôle aérien",
+        "pt": "Aviação e controle de tráfego aéreo"
+      },
+      "names": {
+        "zh": "民航乘务/飞行员",
+        "en": "Cabin crew & pilot",
+        "ja": "客室乗務員・パイロット",
+        "es": "Tripulación de cabina y piloto",
+        "de": "Kabinencrew & Pilot",
+        "ko": "객실 승무원·조종사",
+        "fr": "Personnel navigant",
+        "pt": "Tripulação de cabine e piloto"
+      },
+      "recommended_pattern_id": "rapid_forward_7d",
+      "recommended_pattern_slug": "rapid-forward-7d",
+      "recommended_pattern_name_en": "Rapid forward rotation (7 days)",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/cabin-crew-pilot/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/cabin-crew-pilot/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/rapid-forward-7d/"
+    },
+    {
+      "slug": "emergency-dispatcher",
+      "family": "emergency",
+      "family_names": {
+        "zh": "应急救援与公共安全",
+        "en": "Emergency response & public safety",
+        "ja": "救急対応と公共安全",
+        "es": "Emergencias y seguridad pública",
+        "de": "Rettungsdienst und öffentliche Sicherheit",
+        "ko": "응급 대응·공공 안전",
+        "fr": "Secours et sécurité publique",
+        "pt": "Emergência e segurança pública"
+      },
+      "names": {
+        "zh": "应急调度员",
+        "en": "Emergency dispatcher",
+        "ja": "緊急通報指令員",
+        "es": "Operador/a de emergencias",
+        "de": "Notrufdisponent/in",
+        "ko": "긴급 상황 접수 요원",
+        "fr": "Opérateur/trice d’urgence",
+        "pt": "Despachante de emergências"
+      },
+      "recommended_pattern_id": "four_crews_three_shifts",
+      "recommended_pattern_slug": "four-crews-three-shifts",
+      "recommended_pattern_name_en": "Four crews, three shifts (4 groups / 3 shifts)",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/emergency-dispatcher/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/emergency-dispatcher/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/four-crews-three-shifts/"
+    },
+    {
+      "slug": "firefighter",
+      "family": "emergency",
+      "family_names": {
+        "zh": "应急救援与公共安全",
+        "en": "Emergency response & public safety",
+        "ja": "救急対応と公共安全",
+        "es": "Emergencias y seguridad pública",
+        "de": "Rettungsdienst und öffentliche Sicherheit",
+        "ko": "응급 대응·공공 안전",
+        "fr": "Secours et sécurité publique",
+        "pt": "Emergência e segurança pública"
+      },
+      "names": {
+        "zh": "消防员",
+        "en": "Firefighter",
+        "ja": "消防士",
+        "es": "Bombero/a",
+        "de": "Feuerwehrmann/-frau",
+        "ko": "소방관",
+        "fr": "Pompier",
+        "pt": "Bombeiro(a)"
+      },
+      "recommended_pattern_id": "fortyeight_ninetysix",
+      "recommended_pattern_slug": "48-96",
+      "recommended_pattern_name_en": "48/96 (2 days on, 4 days off)",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/firefighter/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/firefighter/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/48-96/"
+    },
+    {
+      "slug": "paramedic-emt",
+      "family": "emergency",
+      "family_names": {
+        "zh": "应急救援与公共安全",
+        "en": "Emergency response & public safety",
+        "ja": "救急対応と公共安全",
+        "es": "Emergencias y seguridad pública",
+        "de": "Rettungsdienst und öffentliche Sicherheit",
+        "ko": "응급 대응·공공 안전",
+        "fr": "Secours et sécurité publique",
+        "pt": "Emergência e segurança pública"
+      },
+      "names": {
+        "zh": "院前急救员/EMT",
+        "en": "Paramedic / EMT",
+        "ja": "救命救急士",
+        "es": "Técnico/a de emergencias",
+        "de": "Notfallsanitäter/in",
+        "ko": "구급대원",
+        "fr": "Ambulancier/ère",
+        "pt": "Socorrista / técnico(a) de emergência"
+      },
+      "recommended_pattern_id": "fortyeight_ninetysix",
+      "recommended_pattern_slug": "48-96",
+      "recommended_pattern_name_en": "48/96 (2 days on, 4 days off)",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/paramedic-emt/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/paramedic-emt/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/48-96/"
+    },
+    {
+      "slug": "police-patrol",
+      "family": "emergency",
+      "family_names": {
+        "zh": "应急救援与公共安全",
+        "en": "Emergency response & public safety",
+        "ja": "救急対応と公共安全",
+        "es": "Emergencias y seguridad pública",
+        "de": "Rettungsdienst und öffentliche Sicherheit",
+        "ko": "응급 대응·공공 안전",
+        "fr": "Secours et sécurité publique",
+        "pt": "Emergência e segurança pública"
+      },
+      "names": {
+        "zh": "警务巡逻",
+        "en": "Police patrol officer",
+        "ja": "警察官（巡回）",
+        "es": "Agente de patrulla",
+        "de": "Streifenpolizist/in",
+        "ko": "순찰 경찰관",
+        "fr": "Agent de patrouille",
+        "pt": "Policial de patrulha"
+      },
+      "recommended_pattern_id": "three_two_two",
+      "recommended_pattern_slug": "three-two-two",
+      "recommended_pattern_name_en": "3-2-2 rotating pattern",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/police-patrol/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/police-patrol/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/three-two-two/"
+    },
+    {
+      "slug": "emergency-nurse",
+      "family": "hospital",
+      "family_names": {
+        "zh": "医院临床与医技",
+        "en": "Hospital clinical & allied health",
+        "ja": "病院の臨床・コメディカル",
+        "es": "Clínica hospitalaria y salud aliada",
+        "de": "Klinik und Gesundheitsberufe",
+        "ko": "병원 임상·의료지원",
+        "fr": "Clinique hospitalière et paramédical",
+        "pt": "Clínica hospitalar e saúde aliada"
+      },
+      "names": {
+        "zh": "急诊科护士",
+        "en": "Emergency department nurse",
+        "ja": "救急外来看護師",
+        "es": "Enfermero/a de urgencias",
+        "de": "Notaufnahmepflegekraft",
+        "ko": "응급실 간호사",
+        "fr": "Infirmier/ère aux urgences",
+        "pt": "Enfermeiro(a) de emergência"
+      },
+      "recommended_pattern_id": "two_shift_12h_2on2off",
+      "recommended_pattern_slug": "two-shift-12h-2on2off",
+      "recommended_pattern_name_en": "12-hour two-shift rotation (2 on / 2 off)",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/emergency-nurse/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/emergency-nurse/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/two-shift-12h-2on2off/"
+    },
+    {
+      "slug": "hospital-pharmacist",
+      "family": "hospital",
+      "family_names": {
+        "zh": "医院临床与医技",
+        "en": "Hospital clinical & allied health",
+        "ja": "病院の臨床・コメディカル",
+        "es": "Clínica hospitalaria y salud aliada",
+        "de": "Klinik und Gesundheitsberufe",
+        "ko": "병원 임상·의료지원",
+        "fr": "Clinique hospitalière et paramédical",
+        "pt": "Clínica hospitalar e saúde aliada"
+      },
+      "names": {
+        "zh": "住院药师",
+        "en": "Hospital pharmacist",
+        "ja": "病院薬剤師",
+        "es": "Farmacéutico/a hospitalario",
+        "de": "Krankenhausapotheker/in",
+        "ko": "병원 약사",
+        "fr": "Pharmacien/ne hospitalier/ère",
+        "pt": "Farmacêutico(a) hospitalar"
+      },
+      "recommended_pattern_id": "five_on_two_off_8h",
+      "recommended_pattern_slug": "five-on-two-off-8h",
+      "recommended_pattern_name_en": "5 on / 2 off office-hours",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/hospital-pharmacist/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/hospital-pharmacist/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/five-on-two-off-8h/"
+    },
+    {
+      "slug": "icu-nurse",
+      "family": "hospital",
+      "family_names": {
+        "zh": "医院临床与医技",
+        "en": "Hospital clinical & allied health",
+        "ja": "病院の臨床・コメディカル",
+        "es": "Clínica hospitalaria y salud aliada",
+        "de": "Klinik und Gesundheitsberufe",
+        "ko": "병원 임상·의료지원",
+        "fr": "Clinique hospitalière et paramédical",
+        "pt": "Clínica hospitalar e saúde aliada"
+      },
+      "names": {
+        "zh": "ICU 护士",
+        "en": "ICU nurse",
+        "ja": "ICU看護師",
+        "es": "Enfermero/a de UCI",
+        "de": "Intensivpflegekraft",
+        "ko": "중환자실 간호사",
+        "fr": "Infirmier/ère en réanimation",
+        "pt": "Enfermeiro(a) de UTI"
+      },
+      "recommended_pattern_id": "nursing_12h_3on3off",
+      "recommended_pattern_slug": "nursing-12h-3on3off",
+      "recommended_pattern_name_en": "Nursing 3 on / 3 off, 12-hour",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/icu-nurse/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/icu-nurse/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/nursing-12h-3on3off/"
+    },
+    {
+      "slug": "midwife",
+      "family": "hospital",
+      "family_names": {
+        "zh": "医院临床与医技",
+        "en": "Hospital clinical & allied health",
+        "ja": "病院の臨床・コメディカル",
+        "es": "Clínica hospitalaria y salud aliada",
+        "de": "Klinik und Gesundheitsberufe",
+        "ko": "병원 임상·의료지원",
+        "fr": "Clinique hospitalière et paramédical",
+        "pt": "Clínica hospitalar e saúde aliada"
+      },
+      "names": {
+        "zh": "产科助产士",
+        "en": "Midwife",
+        "ja": "助産師",
+        "es": "Matrona",
+        "de": "Hebamme",
+        "ko": "조산사",
+        "fr": "Sage-femme",
+        "pt": "Parteira"
+      },
+      "recommended_pattern_id": "in_house_24h_1in4",
+      "recommended_pattern_slug": "in-house-24h-1in4",
+      "recommended_pattern_name_en": "1-in-4 24-hour in-house on-call",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/midwife/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/midwife/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/in-house-24h-1in4/"
+    },
+    {
+      "slug": "operating-room-nurse",
+      "family": "hospital",
+      "family_names": {
+        "zh": "医院临床与医技",
+        "en": "Hospital clinical & allied health",
+        "ja": "病院の臨床・コメディカル",
+        "es": "Clínica hospitalaria y salud aliada",
+        "de": "Klinik und Gesundheitsberufe",
+        "ko": "병원 임상·의료지원",
+        "fr": "Clinique hospitalière et paramédical",
+        "pt": "Clínica hospitalar e saúde aliada"
+      },
+      "names": {
+        "zh": "手术室护士",
+        "en": "Operating room nurse",
+        "ja": "手術室看護師",
+        "es": "Enfermero/a de quirófano",
+        "de": "OP-Pflegekraft",
+        "ko": "수술실 간호사",
+        "fr": "Infirmier/ère de bloc opératoire",
+        "pt": "Enfermeiro(a) de centro cirúrgico"
+      },
+      "recommended_pattern_id": "four_crews_three_shifts",
+      "recommended_pattern_slug": "four-crews-three-shifts",
+      "recommended_pattern_name_en": "Four crews, three shifts (4 groups / 3 shifts)",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/operating-room-nurse/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/operating-room-nurse/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/four-crews-three-shifts/"
+    },
+    {
+      "slug": "radiology-technologist",
+      "family": "hospital",
+      "family_names": {
+        "zh": "医院临床与医技",
+        "en": "Hospital clinical & allied health",
+        "ja": "病院の臨床・コメディカル",
+        "es": "Clínica hospitalaria y salud aliada",
+        "de": "Klinik und Gesundheitsberufe",
+        "ko": "병원 임상·의료지원",
+        "fr": "Clinique hospitalière et paramédical",
+        "pt": "Clínica hospitalar e saúde aliada"
+      },
+      "names": {
+        "zh": "医学影像技师",
+        "en": "Radiologic technologist",
+        "ja": "放射線技師",
+        "es": "Técnico/a en radiología",
+        "de": "Radiologietechnologe/-in",
+        "ko": "영상의학 기사",
+        "fr": "Technologue en radiologie",
+        "pt": "Técnico(a) em radiologia"
+      },
+      "recommended_pattern_id": "rapid_forward_7d",
+      "recommended_pattern_slug": "rapid-forward-7d",
+      "recommended_pattern_name_en": "Rapid forward rotation (7 days)",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/radiology-technologist/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/radiology-technologist/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/rapid-forward-7d/"
+    },
+    {
+      "slug": "resident-physician",
+      "family": "hospital",
+      "family_names": {
+        "zh": "医院临床与医技",
+        "en": "Hospital clinical & allied health",
+        "ja": "病院の臨床・コメディカル",
+        "es": "Clínica hospitalaria y salud aliada",
+        "de": "Klinik und Gesundheitsberufe",
+        "ko": "병원 임상·의료지원",
+        "fr": "Clinique hospitalière et paramédical",
+        "pt": "Clínica hospitalar e saúde aliada"
+      },
+      "names": {
+        "zh": "住院医师/规培轮转",
+        "en": "Resident physician",
+        "ja": "研修医",
+        "es": "Médico/a residente",
+        "de": "Assistenzarzt/ärztin",
+        "ko": "전공의",
+        "fr": "Médecin résident",
+        "pt": "Médico(a) residente"
+      },
+      "recommended_pattern_id": "in_house_24h_1in4",
+      "recommended_pattern_slug": "in-house-24h-1in4",
+      "recommended_pattern_name_en": "1-in-4 24-hour in-house on-call",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/resident-physician/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/resident-physician/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/in-house-24h-1in4/"
+    },
+    {
+      "slug": "respiratory-therapist",
+      "family": "hospital",
+      "family_names": {
+        "zh": "医院临床与医技",
+        "en": "Hospital clinical & allied health",
+        "ja": "病院の臨床・コメディカル",
+        "es": "Clínica hospitalaria y salud aliada",
+        "de": "Klinik und Gesundheitsberufe",
+        "ko": "병원 임상·의료지원",
+        "fr": "Clinique hospitalière et paramédical",
+        "pt": "Clínica hospitalar e saúde aliada"
+      },
+      "names": {
+        "zh": "呼吸治疗师",
+        "en": "Respiratory therapist",
+        "ja": "呼吸療法士",
+        "es": "Terapeuta respiratorio",
+        "de": "Atmungstherapeut/in",
+        "ko": "호흡치료사",
+        "fr": "Thérapeute respiratoire",
+        "pt": "Fisioterapeuta respiratório"
+      },
+      "recommended_pattern_id": "two_shift_12h_2on2off",
+      "recommended_pattern_slug": "two-shift-12h-2on2off",
+      "recommended_pattern_name_en": "12-hour two-shift rotation (2 on / 2 off)",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/respiratory-therapist/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/respiratory-therapist/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/two-shift-12h-2on2off/"
+    },
+    {
+      "slug": "hotel-night-auditor",
+      "family": "hospitality",
+      "family_names": {
+        "zh": "酒店与安保",
+        "en": "Hospitality & security",
+        "ja": "ホテル・警備",
+        "es": "Hotelería y seguridad",
+        "de": "Hotellerie und Sicherheit",
+        "ko": "호텔·보안",
+        "fr": "Hôtellerie et sécurité",
+        "pt": "Hotelaria e segurança"
+      },
+      "names": {
+        "zh": "酒店夜班前台审计",
+        "en": "Hotel night auditor",
+        "ja": "ホテル夜間監査スタッフ",
+        "es": "Auditor/a nocturno de hotel",
+        "de": "Nachtportier/Hotel-Night-Auditor",
+        "ko": "호텔 야간 감사원",
+        "fr": "Auditeur/trice de nuit d’hôtel",
+        "pt": "Auditor(a) noturno de hotel"
+      },
+      "recommended_pattern_id": "permanent_nights_12h",
+      "recommended_pattern_slug": "permanent-nights-12h",
+      "recommended_pattern_name_en": "Permanent night shift, 12-hour",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/hotel-night-auditor/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/hotel-night-auditor/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/permanent-nights-12h/"
+    },
+    {
+      "slug": "security-patrol",
+      "family": "hospitality",
+      "family_names": {
+        "zh": "酒店与安保",
+        "en": "Hospitality & security",
+        "ja": "ホテル・警備",
+        "es": "Hotelería y seguridad",
+        "de": "Hotellerie und Sicherheit",
+        "ko": "호텔·보안",
+        "fr": "Hôtellerie et sécurité",
+        "pt": "Hotelaria e segurança"
+      },
+      "names": {
+        "zh": "24 小时安保巡逻",
+        "en": "24-hour security patrol",
+        "ja": "24時間警備巡回",
+        "es": "Vigilante de seguridad 24 h",
+        "de": "24-Stunden-Sicherheitsdienst",
+        "ko": "24시간 보안 순찰",
+        "fr": "Agent de sécurité 24 h",
+        "pt": "Segurança de patrulha 24 h"
+      },
+      "recommended_pattern_id": "panama_28d",
+      "recommended_pattern_slug": "panama-2-2-3",
+      "recommended_pattern_name_en": "Panama / 2-2-3 schedule (28 days)",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/security-patrol/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/security-patrol/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/panama-2-2-3/"
+    },
+    {
+      "slug": "automotive-line-worker",
+      "family": "industry",
+      "family_names": {
+        "zh": "制造与流程工业",
+        "en": "Manufacturing & process industry",
+        "ja": "製造・プロセス産業",
+        "es": "Manufactura e industria de procesos",
+        "de": "Fertigung und Prozessindustrie",
+        "ko": "제조·공정 산업",
+        "fr": "Fabrication et industrie de process",
+        "pt": "Manufatura e indústria de processo"
+      },
+      "names": {
+        "zh": "汽车制造产线员工",
+        "en": "Automotive line worker",
+        "ja": "自動車工場ライン作業者",
+        "es": "Operario/a de línea automotriz",
+        "de": "Montagearbeiter/in der Automobilindustrie",
+        "ko": "자동차 생산 라인 작업자",
+        "fr": "Opérateur/trice de ligne automobile",
+        "pt": "Operador(a) de linha automotiva"
+      },
+      "recommended_pattern_id": "panama_28d",
+      "recommended_pattern_slug": "panama-2-2-3",
+      "recommended_pattern_name_en": "Panama / 2-2-3 schedule (28 days)",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/automotive-line-worker/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/automotive-line-worker/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/panama-2-2-3/"
+    },
+    {
+      "slug": "petrochemical-process-operator",
+      "family": "industry",
+      "family_names": {
+        "zh": "制造与流程工业",
+        "en": "Manufacturing & process industry",
+        "ja": "製造・プロセス産業",
+        "es": "Manufactura e industria de procesos",
+        "de": "Fertigung und Prozessindustrie",
+        "ko": "제조·공정 산업",
+        "fr": "Fabrication et industrie de process",
+        "pt": "Manufatura e indústria de processo"
+      },
+      "names": {
+        "zh": "石化/能源流程操作员",
+        "en": "Petrochemical process operator",
+        "ja": "石油化学プロセスオペレーター",
+        "es": "Operador/a de procesos petroquímicos",
+        "de": "Verfahrensoperator/in Petrochemie",
+        "ko": "석유화학 공정 운전원",
+        "fr": "Opérateur/trice de procédés pétrochimiques",
+        "pt": "Operador(a) de processos petroquímicos"
+      },
+      "recommended_pattern_id": "four_crews_three_shifts",
+      "recommended_pattern_slug": "four-crews-three-shifts",
+      "recommended_pattern_name_en": "Four crews, three shifts (4 groups / 3 shifts)",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/petrochemical-process-operator/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/petrochemical-process-operator/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/four-crews-three-shifts/"
+    },
+    {
+      "slug": "semiconductor-fab-technician",
+      "family": "industry",
+      "family_names": {
+        "zh": "制造与流程工业",
+        "en": "Manufacturing & process industry",
+        "ja": "製造・プロセス産業",
+        "es": "Manufactura e industria de procesos",
+        "de": "Fertigung und Prozessindustrie",
+        "ko": "제조·공정 산업",
+        "fr": "Fabrication et industrie de process",
+        "pt": "Manufatura e indústria de processo"
+      },
+      "names": {
+        "zh": "半导体晶圆厂倒班技术员",
+        "en": "Semiconductor fab shift technician",
+        "ja": "半導体工場シフト技術者",
+        "es": "Técnico/a de turno en fábrica de semiconductores",
+        "de": "Schichttechniker/in im Halbleiterwerk",
+        "ko": "반도체 팹 교대 기술자",
+        "fr": "Technicien/ne de shift en usine de semi-conducteurs",
+        "pt": "Técnico(a) de turno em fábrica de semicondutores"
+      },
+      "recommended_pattern_id": "dupont_28d",
+      "recommended_pattern_slug": "dupont-12h",
+      "recommended_pattern_name_en": "DuPont-style 12-hour rotation (28 days)",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/semiconductor-fab-technician/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/semiconductor-fab-technician/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/dupont-12h/"
+    },
+    {
+      "slug": "maritime-crew",
+      "family": "logistics",
+      "family_names": {
+        "zh": "物流、港口与轨道运输",
+        "en": "Logistics, ports & rail",
+        "ja": "物流・港湾・鉄道",
+        "es": "Logística, puertos y ferrocarril",
+        "de": "Logistik, Häfen und Bahn",
+        "ko": "물류·항만·철도",
+        "fr": "Logistique, ports et rail",
+        "pt": "Logística, portos e ferrovia"
+      },
+      "names": {
+        "zh": "港口/海运轮班船员",
+        "en": "Port & maritime shift crew",
+        "ja": "港湾・海運の交替勤務乗組員",
+        "es": "Tripulación portuaria y marítima",
+        "de": "Hafen- und Schiffsbesatzung",
+        "ko": "항만·해운 교대 승무원",
+        "fr": "Équipage portuaire et maritime",
+        "pt": "Tripulação portuária e marítima"
+      },
+      "recommended_pattern_id": "two_crew_24h",
+      "recommended_pattern_slug": "two-crew-24h",
+      "recommended_pattern_name_en": "Two-crew alternate-day 24-hour duty",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/maritime-crew/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/maritime-crew/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/two-crew-24h/"
+    },
+    {
+      "slug": "rail-metro-driver",
+      "family": "logistics",
+      "family_names": {
+        "zh": "物流、港口与轨道运输",
+        "en": "Logistics, ports & rail",
+        "ja": "物流・港湾・鉄道",
+        "es": "Logística, puertos y ferrocarril",
+        "de": "Logistik, Häfen und Bahn",
+        "ko": "물류·항만·철도",
+        "fr": "Logistique, ports et rail",
+        "pt": "Logística, portos e ferrovia"
+      },
+      "names": {
+        "zh": "铁路/地铁列车司机",
+        "en": "Rail / metro train driver",
+        "ja": "鉄道・地下鉄運転士",
+        "es": "Maquinista de tren/metro",
+        "de": "Triebfahrzeugführer/in",
+        "ko": "철도·지하철 기관사",
+        "fr": "Conducteur/trice de train/métro",
+        "pt": "Maquinista de trem/metrô"
+      },
+      "recommended_pattern_id": "three_shift_8h",
+      "recommended_pattern_slug": "three-shift-8h",
+      "recommended_pattern_name_en": "8-hour three-shift rotation",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/rail-metro-driver/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/rail-metro-driver/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/three-shift-8h/"
+    },
+    {
+      "slug": "warehouse-sorter",
+      "family": "logistics",
+      "family_names": {
+        "zh": "物流、港口与轨道运输",
+        "en": "Logistics, ports & rail",
+        "ja": "物流・港湾・鉄道",
+        "es": "Logística, puertos y ferrocarril",
+        "de": "Logistik, Häfen und Bahn",
+        "ko": "물류·항만·철도",
+        "fr": "Logistique, ports et rail",
+        "pt": "Logística, portos e ferrovia"
+      },
+      "names": {
+        "zh": "物流仓储分拣员",
+        "en": "Warehouse sorter",
+        "ja": "物流倉庫の仕分け作業者",
+        "es": "Clasificador/a de almacén",
+        "de": "Lagerkommissionierer/in",
+        "ko": "물류 창고 분류원",
+        "fr": "Préparateur/trice de commandes",
+        "pt": "Separador(a) de armazém"
+      },
+      "recommended_pattern_id": "two_shift_12h_2on2off",
+      "recommended_pattern_slug": "two-shift-12h-2on2off",
+      "recommended_pattern_name_en": "12-hour two-shift rotation (2 on / 2 off)",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/warehouse-sorter/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/warehouse-sorter/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/two-shift-12h-2on2off/"
+    },
+    {
+      "slug": "cloud-sre-oncall",
+      "family": "tech",
+      "family_names": {
+        "zh": "数据中心与云运维",
+        "en": "Data center & cloud operations",
+        "ja": "データセンター・クラウド運用",
+        "es": "Centro de datos y operaciones cloud",
+        "de": "Rechenzentrum und Cloud-Betrieb",
+        "ko": "데이터센터·클라우드 운영",
+        "fr": "Centre de données et opérations cloud",
+        "pt": "Data center e operações em nuvem"
+      },
+      "names": {
+        "zh": "24/7 云服务 SRE 值班工程师",
+        "en": "24/7 cloud SRE on-call engineer",
+        "ja": "24時間クラウドSRE当番エンジニア",
+        "es": "Ingeniero/a SRE de guardia 24/7",
+        "de": "24/7-Cloud-SRE-Bereitschaft",
+        "ko": "24/7 클라우드 SRE 당직 엔지니어",
+        "fr": "Ingénieur/e SRE d’astreinte 24/7",
+        "pt": "Engenheiro(a) SRE de plantão 24/7"
+      },
+      "recommended_pattern_id": "seven_on_seven_off_12h",
+      "recommended_pattern_slug": "seven-on-seven-off-12h",
+      "recommended_pattern_name_en": "7 on / 7 off, 12-hour",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/cloud-sre-oncall/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/cloud-sre-oncall/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/seven-on-seven-off-12h/"
+    },
+    {
+      "slug": "data-center-noc",
+      "family": "tech",
+      "family_names": {
+        "zh": "数据中心与云运维",
+        "en": "Data center & cloud operations",
+        "ja": "データセンター・クラウド運用",
+        "es": "Centro de datos y operaciones cloud",
+        "de": "Rechenzentrum und Cloud-Betrieb",
+        "ko": "데이터센터·클라우드 운영",
+        "fr": "Centre de données et opérations cloud",
+        "pt": "Data center e operações em nuvem"
+      },
+      "names": {
+        "zh": "数据中心 NOC 运维",
+        "en": "Data center NOC operator",
+        "ja": "データセンターNOC運用",
+        "es": "Operador/a de NOC en centro de datos",
+        "de": "Data-Center-NOC-Techniker/in",
+        "ko": "데이터센터 NOC 운영자",
+        "fr": "Opérateur/trice NOC de centre de données",
+        "pt": "Operador(a) de NOC de data center"
+      },
+      "recommended_pattern_id": "four_on_four_off_12h",
+      "recommended_pattern_slug": "four-on-four-off-12h",
+      "recommended_pattern_name_en": "4 on / 4 off, 12-hour",
+      "career_page_url": "https://jipaiban.junshian.cn/careers/data-center-noc/",
+      "career_page_url_en": "https://jipaiban.junshian.cn/en/careers/data-center-noc/",
+      "recommended_generic_calendar_url": "https://jipaiban.junshian.cn/calendars-2027/four-on-four-off-12h/"
+    }
+  ]
+}
